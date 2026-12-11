@@ -1,0 +1,12 @@
+--- Validation Summary ---
+Total issues: 2658
+By severity:
+  ERROR: 2
+  WARNING: 1328
+  INFO: 1328
+By validator:
+  nwbinspector: 1330
+  dandi: 1328
+By standard:
+  N/A: 1330
+  DANDI-LAYOUT: 1328
